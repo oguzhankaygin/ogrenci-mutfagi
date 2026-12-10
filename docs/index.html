@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#233c2d">
+  <meta name="description" content="Bütçene ve mutfak ekipmanına göre öğrenci menüsü ve alışveriş listesi hazırla.">
+  <meta property="og:title" content="Öğrenci Mutfağı">
+  <meta property="og:description" content="Öğrenci menünü bütçene ve mutfak ekipmanına göre planla.">
+  <title>Öğrenci Mutfağı</title>
+  <link rel="icon" href="./icons/mutfak.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/mutfak-192.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#ayarlar">Plan ayarlarına geç</a>
+  <header class="top">
+    <div class="wrap masthead">
+      <a class="brand" href="./"><img src="./icons/mutfak.svg" alt="" width="36" height="36">Öğrenci Mutfağı</a>
+      <nav aria-label="Bölümler"><a href="#ayarlar" id="plan-baglanti">Menü planı</a><a href="#fiyatlar" id="fiyat-baglanti">Fiyatlar</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <h1>Bu hafta ne pişirsek?</h1>
+      <p>Bütçeni ve elindeki ekipmanı seç. Menü, toplu pişirme planı ve market listesi birlikte hazır olsun.</p>
+    </div>
+    <p id="durum" role="status" aria-atomic="true"></p>
+    <div class="workspace" id="calisma">
+      <section class="panel settings" id="ayarlar" tabindex="-1">
+        <h2>Plan ayarları</h2>
+        <form id="form">
+          <label>Haftalık bütçe (TL)<input name="butce" value="650" inputmode="decimal" required></label>
+          <div class="pair">
+            <label>Gün sayısı<select name="gun"><option>3</option><option>4</option><option selected>5</option><option>6</option><option>7</option></select></label>
+            <label>Kişi sayısı<input name="kisi" type="number" value="1" min="1" max="12" required></label>
+          </div>
+          <fieldset><legend>Öğünler</legend>
+            <label><input name="ogun" type="checkbox" value="kahvaltı" checked> Kahvaltı</label>
+            <label><input name="ogun" type="checkbox" value="öğle" checked> Öğle</label>
+            <label><input name="ogun" type="checkbox" value="akşam" checked> Akşam</label>
+            <p class="field-note" id="ogun-hata" hidden>En az bir öğün seç.</p>
+          </fieldset>
+          <fieldset><legend>Ekipman</legend>
+            <label><input name="ekipman" type="checkbox" value="isitici" checked> Su ısıtıcısı</label>
+            <label><input name="ekipman" type="checkbox" value="mikrodalga" checked> Mikrodalga</label>
+            <label><input name="ekipman" type="checkbox" value="ocak"> Tek ocak</label>
+            <label><input name="buzdolabi" type="checkbox" checked> Buzdolabı</label>
+          </fieldset>
+          <details>
+            <summary>Beslenme ve alerjen filtreleri</summary>
+            <label>Beslenme tercihi<select name="beslenme"><option value="">Tümü</option><option value="vejetaryen">Vejetaryen</option><option value="vegan">Vegan</option></select></label>
+            <fieldset><legend>Hariç tut</legend>
+              <label><input name="alerjen" type="checkbox" value="gluten"> Gluten</label>
+              <label><input name="alerjen" type="checkbox" value="sut"> Süt</label>
+              <label><input name="alerjen" type="checkbox" value="yumurta"> Yumurta</label>
+              <label><input name="alerjen" type="checkbox" value="kuruyemis"> Kuruyemiş</label>
+              <label><input name="alerjen" type="checkbox" value="baklagil"> Baklagil</label>
+            </fieldset>
+            <p class="field-note">Alerjenler için etiketleri kendin kontrol et.</p>
+          </details>
+          <div class="actions">
+            <button class="primary" type="submit">Planı oluştur</button>
+            <button type="button" id="baska">Başka plan</button>
+          </div>
+        </form>
+      </section>
+      <section id="sonuc" aria-labelledby="sonuc-baslik">
+        <div class="section-head"><h2 id="sonuc-baslik" tabindex="-1">Haftalık menü</h2><a href="#alisveris">Alışveriş listesine geç</a></div>
+        <div id="ozet"></div>
+        <div id="gunler"></div>
+        <section class="panel" id="toplu"></section>
+        <section class="panel" id="oneriler"></section>
+        <section class="panel" id="alisveris" tabindex="-1">
+          <h2>Alışveriş listesi</h2>
+          <div id="liste"></div>
+          <div class="actions">
+            <button id="markdown">Markdown kopyala</button><button id="txt">TXT indir</button>
+            <button id="csv">CSV indir</button><button id="yazdir">Yazdır</button>
+          </div>
+        </section>
+        <section class="panel" id="claude">
+          <h2>Claude ile kişiselleştir</h2>
+          <p>İstemi Claude’a aktardığında plan ve filtrelerin Claude ile paylaşılır.</p>
+          <div class="actions"><a class="button primary" id="claude-ac" target="_blank" rel="noopener noreferrer" href="https://claude.ai/new">Claude’da aç</a><button id="istem-kopyala">İstemi kopyala</button></div>
+          <details><summary>Claude yanıtını yapıştır</summary>
+            <label>Claude yanıtı<textarea id="yanit" rows="5" maxlength="100000"></textarea></label>
+            <button id="yanit-oku">Yanıtı göster</button>
+            <div id="yanit-sonuc"></div>
+          </details>
+        </section>
+      </section>
+    </div>
+    <section class="panel" id="fiyatlar" tabindex="-1" hidden>
+      <h2>Paket fiyatları</h2>
+      <p id="fiyat-notu"></p>
+      <div class="actions">
+        <button id="fiyat-csv">Fiyat CSV indir</button><button id="fiyat-sifirla">Örnek fiyatlara dön</button>
+      </div>
+      <label>Fiyat CSV içe aktar<input id="fiyat-dosya" type="file" accept=".csv,text/csv"></label>
+      <p class="field-note">İçe aktarmak için indirilen CSV’nin paket fiyatı sütununu düzenle. Ondalık virgül kullanabilirsin.</p>
+      <label>Malzeme ara<input id="fiyat-ara" type="search"></label>
+      <table><caption>Malzeme, paket miktarı ve düzenlenebilir TL fiyatı</caption><thead><tr><th scope="col">Malzeme / paket</th><th scope="col">Paket fiyatı (TL)</th></tr></thead><tbody id="fiyat-satirlar"></tbody></table>
+    </section>
+    <dialog id="kopya" aria-labelledby="kopya-etiket">
+      <label id="kopya-etiket" for="kopya-metin">Kopyalanacak metin</label>
+      <textarea id="kopya-metin" rows="8" readonly></textarea>
+      <button id="kopya-kapat">Metni kapat</button>
+    </dialog>
+    <noscript><p>Plan oluşturmak için JavaScript’i etkinleştir.</p></noscript>
+  </main>
+  <footer class="wrap footer">
+    <p>Ayarlar, fiyatlar ve işaretlerin bu tarayıcıda saklanır.</p>
+    <button id="sil">Verilerimi sil</button>
+  </footer>
+</body>
+</html>

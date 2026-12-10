@@ -1,0 +1,801 @@
+{
+  "ornekFiyatTarihi": "2026-12-10",
+  "malzemeler": [
+    {
+      "id": "bulgur",
+      "ad": "Bulgur",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 28.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "mercimek",
+      "ad": "Kırmızı mercimek",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 38.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "baklagil"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "yesil",
+      "ad": "Yeşil mercimek",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 42.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "baklagil"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "pirinc",
+      "ad": "Pirinç",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 42.0,
+      "rafOmru": 180,
+      "alerjenler": [],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "makarna",
+      "ad": "Makarna",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 24.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "sehriye",
+      "ad": "Arpa şehriye",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 27.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "yulaf",
+      "ad": "Yulaf",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 45.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "irmik",
+      "ad": "İrmik",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 29.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "un",
+      "ad": "Un",
+      "birim": "kg",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 40.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "kuskus",
+      "ad": "Kuskus makarna",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 28.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "ince",
+      "ad": "İnce bulgur",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 30.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "fasulye",
+      "ad": "Kuru fasulye",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 50.0,
+      "rafOmru": 180,
+      "alerjenler": [
+        "baklagil"
+      ],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "misirunu",
+      "ad": "Mısır unu",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 32.0,
+      "rafOmru": 180,
+      "alerjenler": [],
+      "kategori": "Kuru gıda",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "nohut",
+      "ad": "Nohut konservesi (süzülmüş)",
+      "birim": "kg",
+      "paketMiktari": 0.24,
+      "ornekFiyatTL": 28.0,
+      "rafOmru": 2,
+      "alerjenler": [
+        "baklagil"
+      ],
+      "kategori": "Konserve ve sos",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "barbunya",
+      "ad": "Barbunya konservesi (süzülmüş)",
+      "birim": "kg",
+      "paketMiktari": 0.24,
+      "ornekFiyatTL": 33.0,
+      "rafOmru": 2,
+      "alerjenler": [
+        "baklagil"
+      ],
+      "kategori": "Konserve ve sos",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "misir",
+      "ad": "Mısır konservesi (süzülmüş)",
+      "birim": "kg",
+      "paketMiktari": 0.15,
+      "ornekFiyatTL": 29.0,
+      "rafOmru": 2,
+      "alerjenler": [],
+      "kategori": "Konserve ve sos",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "ton",
+      "ad": "Ton balığı (süzülmüş)",
+      "birim": "kg",
+      "paketMiktari": 0.08,
+      "ornekFiyatTL": 59.0,
+      "rafOmru": 1,
+      "alerjenler": [],
+      "kategori": "Konserve ve sos",
+      "vegan": false,
+      "vejetaryen": false
+    },
+    {
+      "id": "salca",
+      "ad": "Domates salçası",
+      "birim": "kg",
+      "paketMiktari": 0.2,
+      "ornekFiyatTL": 32.0,
+      "rafOmru": 5,
+      "alerjenler": [],
+      "kategori": "Konserve ve sos",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "bezelye",
+      "ad": "Bezelye konservesi (süzülmüş)",
+      "birim": "kg",
+      "paketMiktari": 0.24,
+      "ornekFiyatTL": 29.0,
+      "rafOmru": 2,
+      "alerjenler": [
+        "baklagil"
+      ],
+      "kategori": "Konserve ve sos",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "zeytin",
+      "ad": "Zeytin (süzülmüş)",
+      "birim": "kg",
+      "paketMiktari": 0.2,
+      "ornekFiyatTL": 50.0,
+      "rafOmru": 7,
+      "alerjenler": [],
+      "kategori": "Konserve ve sos",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "tursu",
+      "ad": "Salatalık turşusu",
+      "birim": "kg",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 36.0,
+      "rafOmru": 7,
+      "alerjenler": [],
+      "kategori": "Konserve ve sos",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "tahin",
+      "ad": "Tahin",
+      "birim": "kg",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 82.0,
+      "rafOmru": 30,
+      "alerjenler": [
+        "susam"
+      ],
+      "kategori": "Konserve ve sos",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "patates",
+      "ad": "Patates",
+      "birim": "kg",
+      "paketMiktari": 0.2,
+      "ornekFiyatTL": 6.0,
+      "rafOmru": 14,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "sogan",
+      "ad": "Soğan",
+      "birim": "kg",
+      "paketMiktari": 0.15,
+      "ornekFiyatTL": 4.0,
+      "rafOmru": 14,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "havuc",
+      "ad": "Havuç",
+      "birim": "kg",
+      "paketMiktari": 0.15,
+      "ornekFiyatTL": 5.0,
+      "rafOmru": 7,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "domates",
+      "ad": "Domates",
+      "birim": "kg",
+      "paketMiktari": 0.15,
+      "ornekFiyatTL": 8.0,
+      "rafOmru": 4,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "salatalik",
+      "ad": "Salatalık",
+      "birim": "kg",
+      "paketMiktari": 0.15,
+      "ornekFiyatTL": 7.0,
+      "rafOmru": 4,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "lahana",
+      "ad": "Lahana",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 17.0,
+      "rafOmru": 7,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "kabak",
+      "ad": "Kabak",
+      "birim": "kg",
+      "paketMiktari": 0.2,
+      "ornekFiyatTL": 9.0,
+      "rafOmru": 4,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "elma",
+      "ad": "Elma",
+      "birim": "adet",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 8.0,
+      "rafOmru": 10,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "muz",
+      "ad": "Muz",
+      "birim": "adet",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 12.0,
+      "rafOmru": 4,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "limon",
+      "ad": "Limon",
+      "birim": "adet",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 7.0,
+      "rafOmru": 7,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "maydanoz",
+      "ad": "Maydanoz",
+      "birim": "paket",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 14.0,
+      "rafOmru": 3,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "biber",
+      "ad": "Yeşil biber",
+      "birim": "kg",
+      "paketMiktari": 0.1,
+      "ornekFiyatTL": 7.0,
+      "rafOmru": 4,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "portakal",
+      "ad": "Portakal",
+      "birim": "adet",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 8.0,
+      "rafOmru": 7,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "armut",
+      "ad": "Armut",
+      "birim": "adet",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 10.0,
+      "rafOmru": 6,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "mandalina",
+      "ad": "Mandalina",
+      "birim": "adet",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 6.0,
+      "rafOmru": 7,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "ispanak",
+      "ad": "Ispanak",
+      "birim": "kg",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 23.0,
+      "rafOmru": 2,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "mantar",
+      "ad": "Mantar",
+      "birim": "kg",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 32.0,
+      "rafOmru": 2,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "sarimsak",
+      "ad": "Sarımsak",
+      "birim": "adet",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 10.0,
+      "rafOmru": 14,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "pancar",
+      "ad": "Pancar",
+      "birim": "kg",
+      "paketMiktari": 0.2,
+      "ornekFiyatTL": 9.0,
+      "rafOmru": 7,
+      "alerjenler": [],
+      "kategori": "Sebze ve meyve",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "yumurta",
+      "ad": "Yumurta",
+      "birim": "adet",
+      "paketMiktari": 6.0,
+      "ornekFiyatTL": 42.0,
+      "rafOmru": 14,
+      "alerjenler": [
+        "yumurta"
+      ],
+      "kategori": "Süt ve yumurta",
+      "vegan": false,
+      "vejetaryen": true
+    },
+    {
+      "id": "yogurt",
+      "ad": "Yoğurt",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 40.0,
+      "rafOmru": 4,
+      "alerjenler": [
+        "sut"
+      ],
+      "kategori": "Süt ve yumurta",
+      "vegan": false,
+      "vejetaryen": true
+    },
+    {
+      "id": "peynir",
+      "ad": "Beyaz peynir",
+      "birim": "kg",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 78.0,
+      "rafOmru": 5,
+      "alerjenler": [
+        "sut"
+      ],
+      "kategori": "Süt ve yumurta",
+      "vegan": false,
+      "vejetaryen": true
+    },
+    {
+      "id": "sut",
+      "ad": "Süt",
+      "birim": "L",
+      "paketMiktari": 1.0,
+      "ornekFiyatTL": 40.0,
+      "rafOmru": 3,
+      "alerjenler": [
+        "sut"
+      ],
+      "kategori": "Süt ve yumurta",
+      "vegan": false,
+      "vejetaryen": true
+    },
+    {
+      "id": "lor",
+      "ad": "Lor peyniri",
+      "birim": "kg",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 45.0,
+      "rafOmru": 3,
+      "alerjenler": [
+        "sut"
+      ],
+      "kategori": "Süt ve yumurta",
+      "vegan": false,
+      "vejetaryen": true
+    },
+    {
+      "id": "ayran",
+      "ad": "Ayran",
+      "birim": "L",
+      "paketMiktari": 0.2,
+      "ornekFiyatTL": 13.0,
+      "rafOmru": 1,
+      "alerjenler": [
+        "sut"
+      ],
+      "kategori": "Süt ve yumurta",
+      "vegan": false,
+      "vejetaryen": true
+    },
+    {
+      "id": "kefir",
+      "ad": "Kefir",
+      "birim": "L",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 23.0,
+      "rafOmru": 2,
+      "alerjenler": [
+        "sut"
+      ],
+      "kategori": "Süt ve yumurta",
+      "vegan": false,
+      "vejetaryen": true
+    },
+    {
+      "id": "ekmek",
+      "ad": "Tam buğday ekmeği",
+      "birim": "kg",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 18.0,
+      "rafOmru": 2,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Ekmek",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "lavas",
+      "ad": "Lavaş",
+      "birim": "kg",
+      "paketMiktari": 0.2,
+      "ornekFiyatTL": 24.0,
+      "rafOmru": 3,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Ekmek",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "galeta",
+      "ad": "Galeta",
+      "birim": "kg",
+      "paketMiktari": 0.15,
+      "ornekFiyatTL": 22.0,
+      "rafOmru": 30,
+      "alerjenler": [
+        "gluten"
+      ],
+      "kategori": "Ekmek",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "tavuk",
+      "ad": "Tavuk but",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 79.0,
+      "rafOmru": 1,
+      "alerjenler": [],
+      "kategori": "Et ve balık",
+      "vegan": false,
+      "vejetaryen": false
+    },
+    {
+      "id": "kiyma",
+      "ad": "Dana kıyma",
+      "birim": "kg",
+      "paketMiktari": 0.25,
+      "ornekFiyatTL": 149.0,
+      "rafOmru": 1,
+      "alerjenler": [],
+      "kategori": "Et ve balık",
+      "vegan": false,
+      "vejetaryen": false
+    },
+    {
+      "id": "sardalya",
+      "ad": "Sardalya konservesi (süzülmüş)",
+      "birim": "kg",
+      "paketMiktari": 0.09,
+      "ornekFiyatTL": 53.0,
+      "rafOmru": 1,
+      "alerjenler": [],
+      "kategori": "Et ve balık",
+      "vegan": false,
+      "vejetaryen": false
+    },
+    {
+      "id": "yag",
+      "ad": "Ayçiçek yağı",
+      "birim": "L",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 55.0,
+      "rafOmru": 180,
+      "alerjenler": [],
+      "kategori": "Yağ ve baharat",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "tuz",
+      "ad": "Tuz",
+      "birim": "kg",
+      "paketMiktari": 0.5,
+      "ornekFiyatTL": 15.0,
+      "rafOmru": 180,
+      "alerjenler": [],
+      "kategori": "Yağ ve baharat",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "kimyon",
+      "ad": "Kimyon",
+      "birim": "kg",
+      "paketMiktari": 0.04,
+      "ornekFiyatTL": 23.0,
+      "rafOmru": 180,
+      "alerjenler": [],
+      "kategori": "Yağ ve baharat",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "pul",
+      "ad": "Pul biber",
+      "birim": "kg",
+      "paketMiktari": 0.04,
+      "ornekFiyatTL": 22.0,
+      "rafOmru": 180,
+      "alerjenler": [],
+      "kategori": "Yağ ve baharat",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "ceviz",
+      "ad": "Ceviz içi",
+      "birim": "kg",
+      "paketMiktari": 0.1,
+      "ornekFiyatTL": 47.0,
+      "rafOmru": 30,
+      "alerjenler": [
+        "kuruyemis"
+      ],
+      "kategori": "Yağ ve baharat",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "kuruuzum",
+      "ad": "Kuru üzüm",
+      "birim": "kg",
+      "paketMiktari": 0.15,
+      "ornekFiyatTL": 30.0,
+      "rafOmru": 30,
+      "alerjenler": [],
+      "kategori": "Yağ ve baharat",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "tarcin",
+      "ad": "Tarçın",
+      "birim": "kg",
+      "paketMiktari": 0.04,
+      "ornekFiyatTL": 22.0,
+      "rafOmru": 180,
+      "alerjenler": [],
+      "kategori": "Yağ ve baharat",
+      "vegan": true,
+      "vejetaryen": true
+    },
+    {
+      "id": "cekirdek",
+      "ad": "Ay çekirdeği içi",
+      "birim": "kg",
+      "paketMiktari": 0.1,
+      "ornekFiyatTL": 21.0,
+      "rafOmru": 30,
+      "alerjenler": [],
+      "kategori": "Yağ ve baharat",
+      "vegan": true,
+      "vejetaryen": true
+    }
+  ]
+}

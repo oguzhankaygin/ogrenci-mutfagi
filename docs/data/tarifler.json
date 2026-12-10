@@ -1,0 +1,1228 @@
+[
+  {
+    "id": "elma-yulaf",
+    "ad": "Elmalı sıcak yulaf",
+    "ekipman": "isitici",
+    "sure": 9,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "yulaf",
+        "miktar": 0.06
+      },
+      {
+        "id": "elma",
+        "miktar": 1.0
+      }
+    ],
+    "adimlar": [
+      "Yulafı ısıya dayanıklı bir kaseye koy.",
+      "Üzerine kaynar su ekleyip kaseyi kapat.",
+      "Yulaf yumuşayınca doğranmış elmayı karıştır."
+    ],
+    "ogun": [
+      "kahvaltı"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "muz-yulaf",
+    "ad": "Ezme muzlu yulaf",
+    "ekipman": "mikrodalga",
+    "sure": 8,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "yulaf",
+        "miktar": 0.06
+      },
+      {
+        "id": "muz",
+        "miktar": 1.0
+      }
+    ],
+    "adimlar": [
+      "Muzu geniş bir kasede ez.",
+      "Yulafı ve yarım bardak suyu ekle.",
+      "Mikrodalgada birer dakika ısıtıp her turda karıştır."
+    ],
+    "ogun": [
+      "kahvaltı"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "yogurt-yulaf",
+    "ad": "Yoğurtlu elma kasesi",
+    "ekipman": "firinsiz",
+    "sure": 7,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "yulaf",
+        "miktar": 0.05
+      },
+      {
+        "id": "yogurt",
+        "miktar": 0.15
+      },
+      {
+        "id": "elma",
+        "miktar": 1.0
+      }
+    ],
+    "adimlar": [
+      "Elmayı yıka ve küp doğra.",
+      "Yulafı yoğurtla karıştır.",
+      "Elmayı ekleyip hemen servis et."
+    ],
+    "ogun": [
+      "kahvaltı",
+      "atıştırmalık"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten",
+      "sut"
+    ],
+    "vegan": false,
+    "vejetaryen": true
+  },
+  {
+    "id": "patates-kahvalti",
+    "ad": "Ezme patates ve salatalık",
+    "ekipman": "mikrodalga",
+    "sure": 12,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "patates",
+        "miktar": 0.2
+      },
+      {
+        "id": "salatalik",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Patatesi yıka ve kabuğunu birkaç yerinden del.",
+      "Mikrodalgada çatal kolay girene kadar kısa aralıklarla pişir.",
+      "İçini çatalla ez ve salatalık dilimleriyle servis et."
+    ],
+    "ogun": [
+      "kahvaltı"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "elma-misir",
+    "ad": "Elmalı mısır lapası",
+    "ekipman": "mikrodalga",
+    "sure": 10,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "misirunu",
+        "miktar": 0.05
+      },
+      {
+        "id": "elma",
+        "miktar": 1.0
+      }
+    ],
+    "adimlar": [
+      "Mısır ununu geniş bir kasede suyla çırp.",
+      "Mikrodalgada kısa aralıklarla karıştırarak koyulaştır.",
+      "Rendelenmiş elmayı üstüne koy."
+    ],
+    "ogun": [
+      "kahvaltı"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "peynir-ekmek",
+    "ad": "Domatesli lor ekmeği",
+    "ekipman": "firinsiz",
+    "sure": 6,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "ekmek",
+        "miktar": 0.1
+      },
+      {
+        "id": "lor",
+        "miktar": 0.08
+      },
+      {
+        "id": "domates",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Domatesi yıka ve ince dilimle.",
+      "Loru ekmeğe yay.",
+      "Domatesleri üzerine diz."
+    ],
+    "ogun": [
+      "kahvaltı"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten",
+      "sut"
+    ],
+    "vegan": false,
+    "vejetaryen": true
+  },
+  {
+    "id": "yumurta-tava",
+    "ad": "Havuçlu yumurta tavası",
+    "ekipman": "ocak",
+    "sure": 13,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "yumurta",
+        "miktar": 2.0
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      },
+      {
+        "id": "yag",
+        "miktar": 0.01
+      }
+    ],
+    "adimlar": [
+      "Havucu rendeleyip yağda yumuşat.",
+      "Yumurtaları ayrı bir kapta çırpıp tavaya ekle.",
+      "Yumurta tamamen katılaşana kadar karıştırarak pişir."
+    ],
+    "ogun": [
+      "kahvaltı",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "yumurta"
+    ],
+    "vegan": false,
+    "vejetaryen": true
+  },
+  {
+    "id": "ince-havuc",
+    "ad": "Havuçlu ince bulgur",
+    "ekipman": "isitici",
+    "sure": 15,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "ince",
+        "miktar": 0.09
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      },
+      {
+        "id": "limon",
+        "miktar": 1.0
+      }
+    ],
+    "adimlar": [
+      "İnce bulguru kapaklı, ısıya dayanıklı kaseye al.",
+      "Paketindeki ölçüye göre kaynar su ekle ve dinlendir.",
+      "Rende havuç ve limon suyuyla karıştır."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "ince-nohut",
+    "ad": "Nohutlu bulgur kasesi",
+    "ekipman": "isitici",
+    "sure": 15,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "ince",
+        "miktar": 0.08
+      },
+      {
+        "id": "nohut",
+        "miktar": 0.12
+      },
+      {
+        "id": "salatalik",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "İnce bulguru kaynar suyla kapalı kasede yumuşat.",
+      "Nohudu süzüp durula.",
+      "Küp salatalığı ve nohudu ılıyan bulgura ekle."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "baklagil",
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "ince-domates",
+    "ad": "Salçalı ince bulgur",
+    "ekipman": "isitici",
+    "sure": 15,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "ince",
+        "miktar": 0.09
+      },
+      {
+        "id": "salca",
+        "miktar": 0.02
+      },
+      {
+        "id": "domates",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Salçayı ısıya dayanıklı kasede biraz kaynar suyla aç.",
+      "İnce bulguru ve gereken suyu ekleyip kapat.",
+      "Bulgur şişince doğranmış domatesi kat."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "mikro-nohut",
+    "ad": "Nohutlu mikrodalga patates",
+    "ekipman": "mikrodalga",
+    "sure": 14,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "patates",
+        "miktar": 0.2
+      },
+      {
+        "id": "nohut",
+        "miktar": 0.12
+      },
+      {
+        "id": "salca",
+        "miktar": 0.02
+      }
+    ],
+    "adimlar": [
+      "Patatesi yıka, kabuğunu del ve mikrodalgada yumuşat.",
+      "Süzülmüş nohudu salça ve biraz suyla ayrı kasede ısıt.",
+      "Patatesi açıp nohutlu karışımı içine koy."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 0
+    },
+    "alerjenler": [
+      "baklagil"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "mikro-kabak",
+    "ad": "Kabaklı barbunya kasesi",
+    "ekipman": "mikrodalga",
+    "sure": 13,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "kabak",
+        "miktar": 0.2
+      },
+      {
+        "id": "barbunya",
+        "miktar": 0.12
+      }
+    ],
+    "adimlar": [
+      "Kabağı küp doğrayıp mikrodalgaya uygun kaba al.",
+      "Az su ekleyip buhar çıkışı bırakarak yumuşayana kadar pişir.",
+      "Durulanmış barbunyayı karıştırıp birlikte ısıt."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "baklagil"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "mikro-bulgur",
+    "ad": "Mısırlı mikrodalga bulguru",
+    "ekipman": "mikrodalga",
+    "sure": 16,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "bulgur",
+        "miktar": 0.08
+      },
+      {
+        "id": "misir",
+        "miktar": 0.075
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Bulgur ve rendelenmiş havucu geniş bir kaba koy.",
+      "Paket ölçüsündeki suyla kısa aralıklarla karıştırarak pişir.",
+      "Bulgur yumuşayınca süzülmüş mısırı ekle."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "mikro-pancar",
+    "ad": "Ilık pancar ve lor",
+    "ekipman": "mikrodalga",
+    "sure": 15,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "pancar",
+        "miktar": 0.2
+      },
+      {
+        "id": "lor",
+        "miktar": 0.1
+      }
+    ],
+    "adimlar": [
+      "Pancarı soy ve küçük küpler halinde doğra.",
+      "Az suyla mikrodalgada çatal girene kadar pişir.",
+      "Süzüp loru üzerine ufala."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "sut"
+    ],
+    "vegan": false,
+    "vejetaryen": true
+  },
+  {
+    "id": "mercimek-corba",
+    "ad": "Havuçlu mercimek çorbası",
+    "ekipman": "ocak",
+    "sure": 27,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "mercimek",
+        "miktar": 0.08
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      },
+      {
+        "id": "sogan",
+        "miktar": 0.075
+      }
+    ],
+    "adimlar": [
+      "Soğanı doğra ve havucu ince rendele.",
+      "Yıkanmış mercimekle birlikte suya koyup kaynat.",
+      "Mercimek dağılınca kaşıkla ezerek kıvam ver."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 2,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "baklagil"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "bulgur-yesil",
+    "ad": "Yeşil mercimekli bulgur",
+    "ekipman": "ocak",
+    "sure": 33,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "yesil",
+        "miktar": 0.07
+      },
+      {
+        "id": "bulgur",
+        "miktar": 0.07
+      },
+      {
+        "id": "sogan",
+        "miktar": 0.075
+      }
+    ],
+    "adimlar": [
+      "Yeşil mercimeği yıkayıp suda yumuşat.",
+      "Bulguru, doğranmış soğanı ve gerektiği kadar suyu ekle.",
+      "Kısık ateşte suyunu çekene kadar pişir."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 2,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 0
+    },
+    "alerjenler": [
+      "baklagil",
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "makarna-salca",
+    "ad": "Havuçlu salça makarnası",
+    "ekipman": "ocak",
+    "sure": 22,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "makarna",
+        "miktar": 0.1
+      },
+      {
+        "id": "salca",
+        "miktar": 0.025
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      },
+      {
+        "id": "yag",
+        "miktar": 0.01
+      }
+    ],
+    "adimlar": [
+      "Makarnayı haşla ve biraz suyunu ayır.",
+      "Rende havucu yağda çevirip salça ve ayırdığın suyu ekle.",
+      "Makarnayı sosla karıştır."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 2,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "pirinc-bezelye",
+    "ad": "Bezelyeli pirinç tenceresi",
+    "ekipman": "ocak",
+    "sure": 24,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "pirinc",
+        "miktar": 0.08
+      },
+      {
+        "id": "bezelye",
+        "miktar": 0.12
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Pirinci yıka ve doğranmış havuçla tencereye al.",
+      "Suyla kısık ateşte pirinci yumuşat.",
+      "Süzülmüş bezelyeyi ekleyip kısa süre daha ısıt."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 1,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "baklagil"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "lahana-bulgur",
+    "ad": "Lahana ve bulgur tenceresi",
+    "ekipman": "ocak",
+    "sure": 23,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "lahana",
+        "miktar": 0.15
+      },
+      {
+        "id": "bulgur",
+        "miktar": 0.08
+      },
+      {
+        "id": "salca",
+        "miktar": 0.025
+      }
+    ],
+    "adimlar": [
+      "Lahanayı ince şeritler halinde doğra.",
+      "Salçayı tencerede suyla aç ve lahanayı yumuşat.",
+      "Bulguru ekleyip suyunu çekene kadar pişir."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 2,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "kabak-pirinc",
+    "ad": "Kabaklı sulu pirinç",
+    "ekipman": "ocak",
+    "sure": 24,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "kabak",
+        "miktar": 0.2
+      },
+      {
+        "id": "pirinc",
+        "miktar": 0.07
+      },
+      {
+        "id": "sogan",
+        "miktar": 0.075
+      }
+    ],
+    "adimlar": [
+      "Kabağı ve soğanı doğra.",
+      "Pirinci yıkayıp sebzelerle suya al.",
+      "Pirinç yumuşayana kadar kısık ateşte pişir."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 1,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "sehriye",
+    "ad": "Domatesli şehriye çorbası",
+    "ekipman": "ocak",
+    "sure": 18,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "sehriye",
+        "miktar": 0.07
+      },
+      {
+        "id": "domates",
+        "miktar": 0.15
+      },
+      {
+        "id": "salca",
+        "miktar": 0.015
+      }
+    ],
+    "adimlar": [
+      "Domatesi rendele ve salçayla tencereye koy.",
+      "Su ekleyip kaynayınca şehriyeyi dök.",
+      "Şehriye yumuşayana kadar karıştırarak pişir."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 2,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "ispanak",
+    "ad": "Ispanaklı mercimek",
+    "ekipman": "ocak",
+    "sure": 26,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "mercimek",
+        "miktar": 0.08
+      },
+      {
+        "id": "ispanak",
+        "miktar": 0.125
+      },
+      {
+        "id": "sogan",
+        "miktar": 0.075
+      }
+    ],
+    "adimlar": [
+      "Mercimeği yıka ve doğranmış soğanla haşla.",
+      "Ispanağı iyice yıka, doğra ve mercimeğe ekle.",
+      "Ispanak yumuşayınca ocaktan al."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 2,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "baklagil"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "ton-salata",
+    "ad": "Ton balıklı patates salatası",
+    "ekipman": "ocak",
+    "sure": 22,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "patates",
+        "miktar": 0.2
+      },
+      {
+        "id": "ton",
+        "miktar": 0.08
+      },
+      {
+        "id": "salatalik",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Patatesi küp doğrayıp suda haşla.",
+      "Suyunu süzüp patatesi ılıt ve salatalığı doğra.",
+      "Ton balığını süzüp kaseye ekle."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [],
+    "vegan": false,
+    "vejetaryen": false
+  },
+  {
+    "id": "nohut-salata",
+    "ad": "Lahanalı nohut salatası",
+    "ekipman": "firinsiz",
+    "sure": 10,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "nohut",
+        "miktar": 0.12
+      },
+      {
+        "id": "lahana",
+        "miktar": 0.15
+      },
+      {
+        "id": "limon",
+        "miktar": 1.0
+      }
+    ],
+    "adimlar": [
+      "Lahanayı yıka ve ince doğra.",
+      "Nohudu süzüp durula.",
+      "Limon suyunu dök ve karıştır."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "baklagil"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "barbunya-lavas",
+    "ad": "Barbunyalı lavaş dürüm",
+    "ekipman": "firinsiz",
+    "sure": 9,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "barbunya",
+        "miktar": 0.12
+      },
+      {
+        "id": "lavas",
+        "miktar": 0.1
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Durulanan barbunyayı çatalla ez.",
+      "Havucu rendele ve ezmeye karıştır.",
+      "Karışımı lavaşa yayıp sar."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "baklagil",
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "tahin-elma",
+    "ad": "Tahinli elma dilimleri",
+    "ekipman": "firinsiz",
+    "sure": 5,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "elma",
+        "miktar": 1.0
+      },
+      {
+        "id": "tahin",
+        "miktar": 0.02
+      }
+    ],
+    "adimlar": [
+      "Elmayı yıkayıp çekirdeğini çıkar.",
+      "İnce dilimleri tabağa yay.",
+      "Tahini karıştırıp dilimlerin üstüne gezdir."
+    ],
+    "ogun": [
+      "kahvaltı",
+      "atıştırmalık"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "susam"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "muz-ceviz",
+    "ad": "Muz ve ceviz kasesi",
+    "ekipman": "firinsiz",
+    "sure": 5,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "muz",
+        "miktar": 1.0
+      },
+      {
+        "id": "ceviz",
+        "miktar": 0.025
+      }
+    ],
+    "adimlar": [
+      "Muzu soy ve yuvarlak dilimle.",
+      "Cevizi iri parçalar halinde kır.",
+      "İkisini bir kasede birleştir."
+    ],
+    "ogun": [
+      "atıştırmalık",
+      "kahvaltı"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "kuruyemis"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "irmik-elma",
+    "ad": "Elmalı irmik lapası",
+    "ekipman": "ocak",
+    "sure": 12,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "irmik",
+        "miktar": 0.06
+      },
+      {
+        "id": "elma",
+        "miktar": 1.0
+      }
+    ],
+    "adimlar": [
+      "İrmiği tencerede soğuk suyla karıştır.",
+      "Kısık ateşte karıştırarak koyulaştır.",
+      "Rendelenmiş elmayı üzerine ekle."
+    ],
+    "ogun": [
+      "kahvaltı"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "patates-havuc",
+    "ad": "Havuçlu patates tenceresi",
+    "ekipman": "ocak",
+    "sure": 24,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "patates",
+        "miktar": 0.2
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      },
+      {
+        "id": "salca",
+        "miktar": 0.02
+      }
+    ],
+    "adimlar": [
+      "Patatesi ve havucu küçük doğra.",
+      "Salçayı suyla açıp sebzeleri ekle.",
+      "Çatalla kolay ezilene kadar pişir."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 2,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "kiyma-makarna",
+    "ad": "Kıymalı domates makarnası",
+    "ekipman": "ocak",
+    "sure": 26,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "makarna",
+        "miktar": 0.1
+      },
+      {
+        "id": "kiyma",
+        "miktar": 0.09
+      },
+      {
+        "id": "domates",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Makarnayı haşla ve süz.",
+      "Aynı tencerede kıymayı ufalayarak iç sıcaklığı 71 °C olana kadar pişir.",
+      "Rende domatesi ve makarnayı ekleyip karıştır."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 1,
+    "denge": {
+      "proteinKaynagi": true,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [
+      "gluten"
+    ],
+    "vegan": false,
+    "vejetaryen": false
+  },
+  {
+    "id": "pirinc-domates",
+    "ad": "Domatesli mikrodalga pirinci",
+    "ekipman": "mikrodalga",
+    "sure": 23,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "pirinc",
+        "miktar": 0.08
+      },
+      {
+        "id": "domates",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Pirinci yıkayıp geniş mikrodalga kabına al.",
+      "Su ve rende domatesle buhar çıkışı bırakarak pişir.",
+      "Kısa aralıklarla kontrol et ve pirinç yumuşayınca servis et."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [],
+    "vegan": true,
+    "vejetaryen": true
+  },
+  {
+    "id": "mikro-misir",
+    "ad": "Havuçlu mısır lapası",
+    "ekipman": "mikrodalga",
+    "sure": 12,
+    "porsiyon": 1,
+    "malzemeler": [
+      {
+        "id": "misirunu",
+        "miktar": 0.065
+      },
+      {
+        "id": "havuc",
+        "miktar": 0.15
+      }
+    ],
+    "adimlar": [
+      "Mısır ununu geniş bir kasede suyla çırp.",
+      "Rende havucu ekleyip kısa aralıklarla karıştırarak ısıt.",
+      "Lapa koyulaşıp havuç yumuşayınca servis et."
+    ],
+    "ogun": [
+      "öğle",
+      "akşam",
+      "kahvaltı"
+    ],
+    "saklama": 0,
+    "denge": {
+      "proteinKaynagi": false,
+      "sebzeMeyvePorsiyonu": 1
+    },
+    "alerjenler": [],
+    "vegan": true,
+    "vejetaryen": true
+  }
+]
