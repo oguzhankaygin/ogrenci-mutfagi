@@ -8,6 +8,7 @@ Türkiye’de yurtta veya evde yemek hazırlayan üniversite öğrencileri için
 2. **Planı oluştur** ile menüyü gör. **Başka plan** tohum değerini değiştirerek yeni bir seçim dener. Tarif ayrıntılarında ölçüler, adımlar ve temel denge etiketleri vardır.
 3. Toplu pişirme notlarına ve listedeki satın alma günlerine bak. **Daha ucuz yap** bölümünde porsiyon malzeme payını ve paket sepetini ayrı ayrı karşılaştır. Sepet ucuzluyorsa öneriyi uygulayıp menüyü ve listeyi güncelleyebilirsin.
 4. Alışveriş listesini işaretle, Markdown olarak kopyala, TXT/CSV indir veya yazdır. İşaretler tarayıcıda saklanır.
+   **Planı paylaş** ev arkadaşına aynı menüyü açan bir bağlantı verir (telefonda paylaşım menüsü, masaüstünde panoya kopyalama). Bağlantı yalnızca plan ayarlarını, seçimi ve uygulanan değişiklikleri taşır; paket fiyatları ve alışveriş işaretleri her tarayıcıda ayrı kalır.
 5. **Fiyatlar** bölümünde paket fiyatını düzenle. Toplu düzenleme için fiyat CSV’sini indir, `Paket fiyatı TL` sütununu değiştirip yeniden içe aktar. Örneğin `42,50` kabul edilir. Düzenleme planı yeni fiyatlarla yeniden hesaplar. **Örnek fiyatlara dön** özel fiyatları kaldırır.
 6. İstersen **Claude’da aç** ile planı uyarlama istemini aktar. Uzun istemler kopyalanır ve Claude’a elle yapıştırılır. Panoya erişim engellenirse metni seçilebilir alandan kopyala. Claude’un JSON önerisini arayüzdeki alana yapıştırarak okuyabilirsin.
 

@@ -1,8 +1,8 @@
-const CACHE = 'ogrenci-mutfagi-v1';
+const CACHE = 'ogrenci-mutfagi-v2';
 const DOSYALAR = [
   './', './index.html', './style.css', './app.js', './manifest.webmanifest', './sw.js',
   './data/malzemeler.json', './data/tarifler.json',
-  './lib/veri.js', './lib/plan.js', './lib/alisveris.js', './lib/degistir.js', './lib/fiyat.js', './lib/claude.js',
+  './lib/veri.js', './lib/plan.js', './lib/alisveris.js', './lib/degistir.js', './lib/fiyat.js', './lib/claude.js', './lib/paylas.js',
   './icons/mutfak.svg', './icons/mutfak-192.png', './icons/mutfak-512.png',
 ];
 const adres = yol => new URL(yol, self.registration.scope).href;

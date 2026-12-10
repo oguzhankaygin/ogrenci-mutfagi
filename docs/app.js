@@ -3,6 +3,7 @@ import { claudeBaglantisi, claudeYaniti, menuIstemi } from './lib/claude.js';
 import { oneriUygula, planOnerileri } from './lib/degistir.js';
 import { fiyatCSV, fiyatCSVAl, fiyatOku } from './lib/fiyat.js';
 import { haftalikPlan } from './lib/plan.js';
+import { paylasimAdresi, planCoz, planKodla } from './lib/paylas.js';
 import { buyukBasla, ekipmanAdlari, malzeme, malzemeler, miktarYaz, ornekFiyatTarihi, tl } from './lib/veri.js';
 
 const anahtar = 'ogrenci-mutfagi';
@@ -315,6 +316,19 @@ $('markdown').addEventListener('click', () => kopyala(alisverisMarkdown(plan.ali
 $('txt').addEventListener('click', () => indir('alisveris.txt', alisverisMarkdown(plan.alisveris), 'text/plain;charset=utf-8'));
 $('csv').addEventListener('click', () => indir('alisveris.csv', '\uFEFF' + alisverisCSV(plan.alisveris), 'text/csv;charset=utf-8'));
 $('yazdir').addEventListener('click', () => window.print());
+$('paylas').addEventListener('click', async () => {
+  const adres = paylasimAdresi(location.href, planKodla(ayarlar, tohum, degisiklikler));
+  if (navigator.share) {
+    try {
+      await navigator.share({ title: 'Öğrenci Mutfağı planı', text: 'Bu haftaki menü ve alışveriş listesi:', url: adres });
+      durum('Plan bağlantısı paylaşıldı.');
+      return;
+    } catch (hata) {
+      if (hata.name === 'AbortError') return;
+    }
+  }
+  kopyala(adres, 'Plan bağlantısı');
+});
 $('istem-kopyala').addEventListener('click', () => kopyala(istem, 'İstem'));
 $('claude-ac').addEventListener('click', () => {
   if (!claudeBaglantisi(istem)) kopyala(istem, 'Claude’a yapıştırılacak istem');
@@ -387,9 +401,22 @@ $('sil').addEventListener('click', () => {
   durum('Verilerin silindi.');
 });
 $('fiyat-notu').textContent = `Temsilî örnek fiyatlar (${ornekFiyatTarihi}); market fiyatlarıyla doğrulanmadı ve paket başınadır. Doğru bütçe için kendi marketinin fiyatlarını gir.`;
-formuDoldur(kayit.ayarlar);
+const adresParametreleri = new URLSearchParams(location.search);
+const paylasilan = adresParametreleri.has('plan') ? planCoz(adresParametreleri.get('plan')) : undefined;
+if (paylasilan) {
+  tohum = paylasilan.tohum;
+  degisiklikler = paylasilan.degisiklikler;
+  isaretler.clear();
+}
+formuDoldur(paylasilan?.ayarlar ?? kayit.ayarlar);
 fiyatTablosu();
-olustur({ saklansin: false });
+olustur({ saklansin: Boolean(paylasilan) });
+if (paylasilan !== undefined) {
+  history.replaceState(null, '', location.pathname + location.hash);
+  durum(paylasilan
+    ? 'Paylaşılan plan açıldı. Tutarlar bu tarayıcıdaki paket fiyatlarıyla hesaplandı; fiyatlar farklıysa menü de değişebilir.'
+    : 'Plan bağlantısı okunamadı; kayıtlı planın gösteriliyor.');
+}
 window.addEventListener('hashchange', gorunum);
 gorunum();
 

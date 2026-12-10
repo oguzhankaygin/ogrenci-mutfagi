@@ -9,6 +9,7 @@ import { claudeBaglantisi, claudeYaniti, menuIstemi } from '../docs/lib/claude.j
 import { oneriUygula, planOnerileri, tarifOnerileri, ucuzEsdeger } from '../docs/lib/degistir.js';
 import { fiyatCSV, fiyatCSVAl, fiyatOku } from '../docs/lib/fiyat.js';
 import { haftalikPlan } from '../docs/lib/plan.js';
+import { paylasimAdresi, planCoz, planKodla } from '../docs/lib/paylas.js';
 import { malzeme, malzemeler, tarifler } from '../docs/lib/veri.js';
 
 const yurt = {
@@ -213,7 +214,7 @@ test('katalog boyutu, tarif malzemeleri, alerjen ve beslenme etiketleri', () => 
 test('manifest ve service worker statik yayın dosyalarının tümünü kapsar', async () => {
   const docs = new URL('../docs/', import.meta.url);
   const sw = await readFile(new URL('sw.js', docs), 'utf8');
-  assert.match(sw, /'ogrenci-mutfagi-v1'/);
+  assert.match(sw, /'ogrenci-mutfagi-v2'/);
   const dosyalar = [...sw.matchAll(/'\.\/([^']*)'/g)].map(x => x[1]);
   const yayin = await readdir(docs, { recursive: true, withFileTypes: true });
   const olmasiGereken = yayin.filter(x => x.isFile()).map(x => relative(fileURLToPath(docs), join(x.parentPath, x.name)));
@@ -264,7 +265,7 @@ test('service worker Pages alt yolunda çevrimdışı HTML ve JSON döndürür',
     },
     caches: {
       open: async ad => {
-        assert.equal(ad, 'ogrenci-mutfagi-v1');
+        assert.equal(ad, 'ogrenci-mutfagi-v2');
         return {
           addAll: async istekler => {
             for (const istek of istekler) onbellek.set(istek.url, new Response(istek.url));
@@ -295,4 +296,28 @@ test('service worker Pages alt yolunda çevrimdışı HTML ve JSON döndürür',
     request: new Request('https://claude.ai/new'),
     respondWith: () => assert.fail('Harici istek önbellekle işlenmemeli.'),
   });
+});
+
+test('paylaşım bağlantısı aynı planı geri kurar, bozuk kodu reddeder', () => {
+  const ayarlar = {
+    butceTL: 812.5, gunSayisi: 6, kisiSayisi: 2, ogunler: ['öğle', 'akşam'], ekipman: ['isitici', 'ocak'], buzdolabi: false,
+    kisitlar: { vegan: false, vejetaryen: true, alerjenler: ['gluten', 'baklagil'] },
+  };
+  const plan = haftalikPlan({ ...ayarlar, tohum: 4242 });
+  const oneri = planOnerileri(plan, ayarlar).find(x => x.paketTasarrufuTL > 0);
+  const degisiklikler = oneri ? [{ gun: oneri.gun, ogun: oneri.ogun, eski: oneri.eski, yeni: oneri.yeni }] : [];
+  const kod = planKodla(ayarlar, 4242, degisiklikler);
+  assert.match(kod, /^[\w-]+$/);
+  assert.deepEqual(planCoz(kod), { ayarlar, tohum: 4242, degisiklikler });
+  const adres = paylasimAdresi('https://ornek.test/mutfak/?eski=1#fiyatlar', kod);
+  assert.equal(new URL(adres).searchParams.get('plan'), kod);
+  assert.equal(new URL(adres).hash, '');
+  const kodla = v => Buffer.from(JSON.stringify(v)).toString('base64url');
+  const gecerli = { b: 650, g: 5, k: 1, o: '012', e: '01', z: 1, s: 0, a: '', t: 1 };
+  assert.ok(planCoz(kodla(gecerli)));
+  for (const bozuk of [{ ...gecerli, g: 9 }, { ...gecerli, o: '' }, { ...gecerli, e: '7' }, { ...gecerli, b: -1 },
+    { ...gecerli, d: [[1, 0, 'yok', 'kiyma']] }, { ...gecerli, d: [[6, 0, 'kiyma', 'kiyma']] }, { ...gecerli, t: 1.5 }]) {
+    assert.equal(planCoz(kodla(bozuk)), null);
+  }
+  for (const bozuk of ['', 'a+b', '%%%', 'bm90IGpzb24', 'x'.repeat(4001), null]) assert.equal(planCoz(bozuk), null);
 });
