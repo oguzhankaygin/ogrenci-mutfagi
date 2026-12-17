@@ -2,6 +2,7 @@ import { alisverisCSV, alisverisMarkdown, alisGunleri } from './lib/alisveris.js
 import { claudeBaglantisi, claudeYaniti, menuIstemi } from './lib/claude.js';
 import { oneriUygula, planOnerileri } from './lib/degistir.js';
 import { fiyatCSV, fiyatCSVAl, fiyatOku } from './lib/fiyat.js';
+import { aylikPay, kampusCebimBaglantisi } from './lib/butce-aktar.js';
 import { haftalikPlan } from './lib/plan.js';
 import { paylasimAdresi, planCoz, planKodla } from './lib/paylas.js';
 import { buyukBasla, ekipmanAdlari, malzeme, malzemeler, miktarYaz, ornekFiyatTarihi, tl } from './lib/veri.js';
@@ -125,7 +126,14 @@ function sonucuGoster() {
   const israf = dugum('p', `Porsiyon başı ${tl(plan.porsiyonBasiMaliyet)} · Paketlerden kalan %${Math.round(plan.israf * 100)} `, 'hint');
   israf.append(meter);
   const fiyatNotu = dugum('p', `Temsilî örnek fiyatlar (${ornekFiyatTarihi}, market fiyatlarıyla doğrulanmadı) ve düzenlediğin fiyatlarla hesaplandı.`, 'hint');
-  $('ozet').replaceChildren(ozet, israf, fiyatNotu);
+  const aylik = aylikPay(plan, ayarlar);
+  const cebim = dugum('p', undefined, 'hint');
+  const cebimBag = dugum('a', `Aylık bütçeme ekle (≈ ${tl(aylik)})`, 'button');
+  cebimBag.href = kampusCebimBaglantisi(aylik);
+  cebimBag.target = '_blank';
+  cebimBag.rel = 'noopener';
+  cebim.append(cebimBag, dugum('br'), `Kampüs Cebim’i açar ve gıda gideri olarak ekler. Kişi başı, ${ayarlar.gunSayisi} günlük paket toplamı 30 güne ölçeklenir; paket artığı dahil olduğundan üst sınırdır. Bağlantıya yalnızca tutar girer. Önce Fiyatlar bölümünde kendi market fiyatlarını girmen tahmini gerçekçi yapar.`);
+  $('ozet').replaceChildren(ozet, israf, fiyatNotu, cebim);
   for (const u of plan.uyarilar) {
     if (!u.includes('bütçeyi') || plan.acikTL) $('ozet').append(dugum('p', u, 'warning'));
   }

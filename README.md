@@ -10,6 +10,7 @@ Türkiye’de yurtta veya evde yemek hazırlayan üniversite öğrencileri için
 4. Alışveriş listesini işaretle, Markdown olarak kopyala, TXT/CSV indir veya yazdır. İşaretler tarayıcıda saklanır.
    **Planı paylaş** ev arkadaşına aynı menüyü açan bir bağlantı verir (telefonda paylaşım menüsü, masaüstünde panoya kopyalama). Bağlantı yalnızca plan ayarlarını, seçimi ve uygulanan değişiklikleri taşır; paket fiyatları ve alışveriş işaretleri her tarayıcıda ayrı kalır.
 5. **Fiyatlar** bölümünde paket fiyatını düzenle. Toplu düzenleme için fiyat CSV’sini indir, `Paket fiyatı TL` sütununu değiştirip yeniden içe aktar. Örneğin `42,50` kabul edilir. Düzenleme planı yeni fiyatlarla yeniden hesaplar. **Örnek fiyatlara dön** özel fiyatları kaldırır.
+   **Aylık bütçeme ekle** planın kişi başı maliyetini 30 güne ölçekleyip [Kampüs Cebim](https://oguzhankaygin.github.io/kampus-cebim/)’de “Gıda” gideri olarak ekler; oradaki diğer kalemler korunur, aynı kalem varsa tutarı güncellenir. Bağlantıya yalnızca tutar girer. Paket artığı dahil olduğundan tutar üst sınırdır; önce kendi market fiyatlarını girmen tahmini gerçekçi yapar.
 6. İstersen **Claude’da aç** ile planı uyarlama istemini aktar. Uzun istemler kopyalanır ve Claude’a elle yapıştırılır. Panoya erişim engellenirse metni seçilebilir alandan kopyala. Claude’un JSON önerisini arayüzdeki alana yapıştırarak okuyabilirsin.
 
 ## Hesaplama ve sınırlamalar

@@ -9,6 +9,7 @@ import { claudeBaglantisi, claudeYaniti, menuIstemi } from '../docs/lib/claude.j
 import { oneriUygula, planOnerileri, tarifOnerileri, ucuzEsdeger } from '../docs/lib/degistir.js';
 import { fiyatCSV, fiyatCSVAl, fiyatOku } from '../docs/lib/fiyat.js';
 import { haftalikPlan } from '../docs/lib/plan.js';
+import { aylikPay, kampusCebimBaglantisi } from '../docs/lib/butce-aktar.js';
 import { paylasimAdresi, planCoz, planKodla } from '../docs/lib/paylas.js';
 import { malzeme, malzemeler, tarifler } from '../docs/lib/veri.js';
 
@@ -214,7 +215,7 @@ test('katalog boyutu, tarif malzemeleri, alerjen ve beslenme etiketleri', () => 
 test('manifest ve service worker statik yayın dosyalarının tümünü kapsar', async () => {
   const docs = new URL('../docs/', import.meta.url);
   const sw = await readFile(new URL('sw.js', docs), 'utf8');
-  assert.match(sw, /'ogrenci-mutfagi-v2'/);
+  assert.match(sw, /'ogrenci-mutfagi-v3'/);
   const dosyalar = [...sw.matchAll(/'\.\/([^']*)'/g)].map(x => x[1]);
   const yayin = await readdir(docs, { recursive: true, withFileTypes: true });
   const olmasiGereken = yayin.filter(x => x.isFile()).map(x => relative(fileURLToPath(docs), join(x.parentPath, x.name)));
@@ -265,7 +266,7 @@ test('service worker Pages alt yolunda çevrimdışı HTML ve JSON döndürür',
     },
     caches: {
       open: async ad => {
-        assert.equal(ad, 'ogrenci-mutfagi-v2');
+        assert.equal(ad, 'ogrenci-mutfagi-v3');
         return {
           addAll: async istekler => {
             for (const istek of istekler) onbellek.set(istek.url, new Response(istek.url));
@@ -320,4 +321,15 @@ test('paylaşım bağlantısı aynı planı geri kurar, bozuk kodu reddeder', ()
     assert.equal(planCoz(kodla(bozuk)), null);
   }
   for (const bozuk of ['', 'a+b', '%%%', 'bm90IGpzb24', 'x'.repeat(4001), null]) assert.equal(planCoz(bozuk), null);
+});
+
+test('Kampüs Cebim aktarımı: kişi başı aylık pay ve bağlantı', () => {
+  assert.equal(aylikPay({ toplamMaliyet: 700 }, { kisiSayisi: 2, gunSayisi: 7 }), 1500);
+  assert.equal(aylikPay({ toplamMaliyet: 300 }, { kisiSayisi: 1, gunSayisi: 3 }), 3000);
+  const adres = kampusCebimBaglantisi(1500);
+  assert.ok(adres.startsWith('https://oguzhankaygin.github.io/kampus-cebim/#?gider=1&'));
+  const u = new URL(adres);
+  const p = new URLSearchParams(u.hash.slice(2));
+  assert.equal(p.get('tutar'), '1500');
+  assert.equal(p.get('kategori'), 'Gıda');
 });
